@@ -1,0 +1,6 @@
+{
+  "name": "ShopDesk",
+  "description": "Offline-first retail shop inventory, invoicing, and purchase & sales reporting PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
